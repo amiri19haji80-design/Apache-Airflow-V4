@@ -1,4 +1,7 @@
-git fetch origin
-git log --remotes --source --since="2026-11-17" --date=short --format="%h %ad %an %S %s" --name-only
+git branch -r --contains 4b5bbe28
 
-git log --remotes --source -S "chat_unique_id" --date=short --format="%h %ad %an %S %s" --name-only
+
+git branch -r --contains 388bc719
+
+
+git log origin/Ioa/-CI-19070-adding-silver-layer-bbg-chat --since="2026-11-01" --author="tecj51643" --date=short --format="%h %ad %s" --name-only
