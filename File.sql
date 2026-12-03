@@ -1,2 +1,14 @@
-Copy-Item -Recurse sources/apex/bridge_contact_mapping sources/apex/bbg_contact_mapping
-Get-ChildItem sources/apex/bbg_contact_mapping
+SELECT
+    APPVENUE_CONTACT_ID,
+    CRM_CONTACT_NAME,
+    CRM_CLIENT_ID_BLMG,
+    CRM_CLIENT_MC,
+    CRM_CONTACT_ID,
+    CRM_CLIENT_BLMG,
+    CRM_CLIENT_ID_MC,
+    CRM_CLIENT_TYPE,
+    CRM_CONTACT_CITY,
+    CRM_CONTACT_COUNTRY,
+    CRM_CLIENT_COUNTRY,
+    CRM_CONTACT_STATUS
+FROM T_APEX_BBG_CONTACT_MAPPING
