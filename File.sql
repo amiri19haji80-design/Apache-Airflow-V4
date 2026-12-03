@@ -1,7 +1,2 @@
-       chat_unique_id                      AS "Chat Unique Id",
-       chat_room_type                      AS "Chat Room Type",
-       chat_sales_msg_count_blast          AS "Chat Sales Msg Count Blast",
-       chat_client_msg_count_blast         AS "Chat Client Msg Count Blast",
-       chat_sales_msg_count_without_blast  AS "Chat Sales Msg Count Without Blast",
-       chat_client_msg_count_without_blast AS "Chat Client Msg Count Without Blast",
-       chat_is_interaction_without_blast   AS "Chat Is Interaction Without Blast",
+Copy-Item -Recurse sources/apex/bridge_contact_mapping sources/apex/bbg_contact_mapping
+Get-ChildItem sources/apex/bbg_contact_mapping
