@@ -1,7 +1,1 @@
-git branch -r --contains 4b5bbe28
-
-
-git branch -r --contains 388bc719
-
-
-git log origin/Ioa/-CI-19070-adding-silver-layer-bbg-chat --since="2026-11-01" --author="tecj51643" --date=short --format="%h %ad %s" --name-only
+git log origin/master --since="2026-11-01" --date=short --format="%h %ad %an %s" --name-only -- 1_bronze/gmlabllm 1_bronze/apex/bbg_contact_mapping 1_bronze/crm 2_silver/crm 3_gold/crm
