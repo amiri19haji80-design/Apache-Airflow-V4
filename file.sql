@@ -1,2 +1,0 @@
-DROP TABLE IF EXISTS staging_gamma.crm_interactions_partitioned_gold__crm_interactions_partitioned_gold ON CLUSTER serving SYNC
-DROP TABLE IF EXISTS gamma.crm_interactions_partitioned_gold ON CLUSTER serving SYNC
