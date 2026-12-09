@@ -1,8 +1,4 @@
-SELECT hostName() AS host, database, name
-FROM clusterAllReplicas('serving', system.tables)
-WHERE name LIKE '%contact_coverage_with_refog_gold%'
-ORDER BY host, database, name
-
-
-
-SELECT count() FROM gamma.crm_interactions_gold
+SELECT database, name, extract(engine_full, '''([^'']+)''') AS zk_path
+FROM system.tables
+WHERE database IN ('gamma', 'staging_gamma') AND engine LIKE 'Replicated%'
+ORDER BY database, name
