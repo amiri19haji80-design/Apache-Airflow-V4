@@ -1,4 +1,4 @@
-SELECT database, name, extract(engine_full, '''([^'']+)''') AS zk_path
-FROM system.tables
-WHERE database IN ('gamma', 'staging_gamma') AND engine LIKE 'Replicated%'
-ORDER BY database, name
+DROP TABLE IF EXISTS gamma.contact_coverage_with_refog_gold ON CLUSTER serving SYNC
+
+
+DROP TABLE IF EXISTS gamma.crm_interactions_gold ON CLUSTER serving SYNC
