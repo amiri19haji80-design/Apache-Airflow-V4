@@ -1,2 +1,10 @@
-read -s -p "arcane_admin password: " PGPASSWORD; echo; export PGPASSWORD
-psql "host=eurvlid34895.xmp.net.intra port=5432 dbname=postgres user=arcane_admin sslmode=require" -c "SELECT datname, datallowconn, pg_get_userbyid(datdba) AS owner FROM pg_database WHERE datname='arcane';"
+psql "host=eurvlid34895.xmp.net.intra port=5432 dbname=postgres user=arcane_admin sslmode=require" -c "ALTER DATABASE arcane ALLOW_CONNECTIONS true;"
+
+
+unset PGPASSWORD
+sudo docker service update --force arcane_manager
+sudo docker service update --force arcane_gateway
+
+
+
+sudo docker service ls | grep arcane
