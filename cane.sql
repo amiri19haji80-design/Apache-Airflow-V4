@@ -1,4 +1,2 @@
-sudo docker service inspect arcane_manager --format '{{range .Spec.TaskTemplate.ContainerSpec.Env}}{{println .}}{{end}}' | grep -i -E 'db|database|postgres|ssl' | sed -E 's#(://[^:]+:)[^@]+@#\1***@#; s#(PASSWORD=).*#\1***#'
-sudo docker service inspect arcane_manager --format '{{json .Spec.TaskTemplate.ContainerSpec.Secrets}}'
-
-which psql; sudo docker image ls | grep -i -E 'postgres|psql'
+read -s -p "arcane_admin password: " PGPASSWORD; echo; export PGPASSWORD
+psql "host=eurvlid34895.xmp.net.intra port=5432 dbname=postgres user=arcane_admin sslmode=require" -c "SELECT datname, datallowconn, pg_get_userbyid(datdba) AS owner FROM pg_database WHERE datname='arcane';"
