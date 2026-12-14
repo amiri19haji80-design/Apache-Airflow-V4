@@ -1,0 +1,2 @@
+read -s -p "arcane_admin password: " PGPASSWORD; echo; export PGPASSWORD
+psql "host=eurvlid34895.xmp.net.intra port=5432 dbname=postgres user=arcane_admin sslmode=require" -c "SELECT datname, datallowconn, pg_get_userbyid(datdba) AS owner FROM pg_database WHERE datname='arcane';"
