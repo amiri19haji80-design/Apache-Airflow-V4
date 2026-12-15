@@ -1,1 +1,0 @@
-rm -f /tmp/expire_batch.py /tmp/expire.py /tmp/plan_*.txt; unset POLARIS_CLIENT_ID POLARIS_CLIENT_SECRET S3_ENDPOINT S3_ACCESS_KEY S3_SECRET_KEY; history -c; clear
