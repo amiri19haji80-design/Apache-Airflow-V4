@@ -1,1 +1,0 @@
-python /tmp/expire_batch.py apply beta.trusted.cc_with_budget beta.trusted.rates_all_bare
