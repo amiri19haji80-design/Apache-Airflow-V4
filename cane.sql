@@ -1,1 +1,2 @@
-git log --since="2026-12-03" --date=short --format="%h %ad %an %s" --name-only -- 1_bronze/apex 1_bronze/crm 1_bronze/gmlabllm 2_silver/crm 3_gold/crm airflow/dags/late_morning/dag_crm.py
+git diff --stat e296810a 0ad4f7f8 -- 1_bronze/crm 1_bronze/apex 1_bronze/gmlabllm 2_silver/crm 3_gold/crm airflow/dags/late_morning/dag_crm.py
+git diff e296810a 0ad4f7f8 -- 1_bronze/crm 1_bronze/apex 1_bronze/gmlabllm 2_silver/crm 3_gold/crm airflow/dags/late_morning/dag_crm.py > ..\nucleus_crm_2026-12-18.diff
