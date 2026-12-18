@@ -1,2 +1,4 @@
-git diff --stat e296810a 0ad4f7f8 -- 1_bronze/crm 1_bronze/apex 1_bronze/gmlabllm 2_silver/crm 3_gold/crm airflow/dags/late_morning/dag_crm.py
-git diff e296810a 0ad4f7f8 -- 1_bronze/crm 1_bronze/apex 1_bronze/gmlabllm 2_silver/crm 3_gold/crm airflow/dags/late_morning/dag_crm.py > ..\nucleus_crm_2026-12-18.diff
+git status
+git fetch origin
+git switch fix/crm-ce-task-name
+git merge --ff-only origin/master
