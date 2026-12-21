@@ -1,1 +1,20 @@
-for ip in 10.118.86.174 10.118.86.221 10.118.86.222 10.118.86.230 10.118.86.231; do timeout 3 bash -c "</dev/tcp/$ip/2377" && echo "$ip OPEN" || echo "$ip CLOSED"; done
+sudo systemctl restart docker
+sudo systemctl status docker --no-pager | head -5
+
+
+
+
+
+
+
+sudo docker node ls | grep 144307
+sudo docker service ls | grep -i click
+
+
+
+
+
+
+
+
+SELECT hostName() AS host, uptime() AS up_seconds FROM clusterAllReplicas('serving', system.one)
