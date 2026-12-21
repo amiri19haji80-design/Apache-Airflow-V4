@@ -1,3 +1,1 @@
-sudo systemctl status docker --no-pager | head -15
-df -h / /var/lib/docker
-sudo journalctl -u docker --since "2026-12-19" --no-pager | tail -30
+for ip in 10.118.86.174 10.118.86.221 10.118.86.222 10.118.86.230 10.118.86.231; do timeout 3 bash -c "</dev/tcp/$ip/2377" && echo "$ip OPEN" || echo "$ip CLOSED"; done
