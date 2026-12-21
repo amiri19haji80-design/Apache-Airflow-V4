@@ -1,5 +1,3 @@
-git fetch origin
-git switch -C hotfix/crm-union-fix origin/master
-git cherry-pick 8f8696e
-git status
-git push -u origin hotfix/crm-union-fix --force-with-lease
+git switch fix/crm-nucleus-sync-1218
+git branch -D hotfix/crm-union-fix
+git push origin --delete hotfix/crm-union-fix
