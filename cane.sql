@@ -1,5 +1,5 @@
 SELECT
-  if(c.src = '', n.src, c.src)                                   AS source,
+  if(empty(c.src), n.src, c.src)                                  AS source,
   c.core_rows                                                     AS core_rows,
   n.nucleus_rows                                                  AS nucleus_rows,
   toInt64(c.core_rows) - toInt64(n.nucleus_rows)                  AS diff,
