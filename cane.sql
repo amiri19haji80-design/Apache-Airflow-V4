@@ -1,16 +1,19 @@
-sudo docker service update --force --detach=false grafana_gateway
-sudo docker service inspect grafana_gateway --format '{{json .Endpoint.Ports}} {{range .Spec.Labels}}{{.}} {{end}}'
-ls -la /mnt/nfs/grafana/provision/ /mnt/nfs/grafana/provision/dashboard-json/ | head -30
+sudo docker service inspect grafana_gateway --format '{{range $k,$v := .Spec.Labels}}{{$k}}={{$v}}{{println}}{{end}}'
+sudo docker service inspect grafana_grafana --format '{{range .Spec.TaskTemplate.ContainerSpec.Configs}}{{.ConfigName}} -> {{.File.Name}}{{println}}{{end}}'
+ls -la /mnt/nfs/grafana/provision/datasources/ /mnt/nfs/grafana/provision/dashboards/ /mnt/nfs/grafana/provision/alerts/
 
 
 
-
-
-
-echo "$DF_PIPELINES_ROOT"
-find "$DF_PIPELINES_ROOT" -maxdepth 4 -iname "*retention*" 2>/dev/null
 
 
 
 cd ~/work/core
-grep -nE "^class |^def |enabled|engine|keep_days|older_than|max_age|quota" src/core/ops/retention.py | head -40
+grep -n "def retention_path" src/core/mappings/location.py
+grep -rn "boto3.client\|def s3_client\|def _s3" src/core --include=*.py | grep -v test | head -10
+
+
+
+
+
+
+
