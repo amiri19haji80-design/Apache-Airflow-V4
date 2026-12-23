@@ -1,1 +1,0 @@
-sudo docker service ps grafana_grafana grafana_prometheus --filter desired-state=running --no-trunc --format '{{.Name}}\t{{.Node}}\t{{.CurrentState}}\t{{.Error}}'
