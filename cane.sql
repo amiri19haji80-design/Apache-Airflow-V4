@@ -1,1 +1,1 @@
-Fix in interactions_2_0_full.tds only: in every column-instance name and every reference to it, replace "[none:GM Client Priority:nk]" with "[none:gm_client_priority:nk]". Change nothing else. Re-validate (valid XML, 0 missing refs), re-zip interactions_2_0_full.tdsx (1 file), and print the full XML of the manual sort + its column-instance after the fix. STOP.
+l
